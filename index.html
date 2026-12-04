@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a33">
+<meta name="description" content="BamLeo Events Planning & Logistics. Choose luxury event planning or dependable logistics and haulage services.">
+<title>BamLeo | Events Planning & Logistics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071a33;--navy2:#102b4d;--gold:#c8a64c;--gold-light:#ead59a;--cream:#f7f5ef;--ink:#142238;--muted:#667386;--white:#fff;--line:rgba(7,26,51,.12);--shadow:0 22px 65px rgba(7,26,51,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.topline{height:5px;background:linear-gradient(90deg,var(--navy) 0 55%,var(--gold) 55%)}.nav{height:78px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(7,26,51,.08)}.brand{display:flex;align-items:center;gap:11px}.brandmark{width:45px;height:45px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font:700 29px "Playfair Display",serif}.brandname{font-size:15px;font-weight:700;letter-spacing:1.2px;color:var(--navy)}.brandname small{display:block;font-size:9px;letter-spacing:1.8px;margin-top:3px}.navtag{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}.menu{display:none;border:0;background:none;font-size:25px;color:var(--navy)}
+/* Main gateway */
+.gateway-hero{min-height:590px;position:relative;display:flex;align-items:center;color:#fff;background:var(--navy);overflow:hidden}.gateway-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,17,34,.96),rgba(4,17,34,.76) 48%,rgba(4,17,34,.38)),url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2000&q=85") center 45%/cover}.gateway-hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(200,166,76,.28);border-radius:50%;right:-200px;top:35px;box-shadow:0 0 0 55px rgba(200,166,76,.035),0 0 0 110px rgba(200,166,76,.025)}.hero-inner{position:relative;z-index:1;width:min(1120px,88%);margin:auto;padding:95px 0}.eyebrow{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:2.8px;font-size:10px;font-weight:700;color:var(--gold-light)}.eyebrow:before{content:"";width:32px;height:1px;background:var(--gold)}.gateway-hero h1{font:600 clamp(45px,6vw,76px)/1.08 "Playfair Display",serif;max-width:760px;margin:22px 0}.gateway-hero h1 em{color:var(--gold-light);font-style:normal}.gateway-hero p{font-size:15px;line-height:1.9;color:rgba(255,255,255,.78);max-width:620px;margin-bottom:0}.hero-meta{display:flex;flex-wrap:wrap;gap:27px;margin-top:42px;font-size:10px;text-transform:uppercase;letter-spacing:1.6px;color:rgba(255,255,255,.78)}.hero-meta span:before{content:"✦";color:var(--gold);margin-right:9px}
+.choose{padding:88px 6% 105px;background:var(--cream)}.heading{text-align:center;max-width:700px;margin:0 auto 42px}.heading .eyebrow{justify-content:center}.heading h2{font:600 clamp(33px,4vw,48px)/1.15 "Playfair Display",serif;color:var(--navy);margin:16px 0}.heading p{font-size:14px;line-height:1.8;color:var(--muted);margin:0}.choice-grid{width:min(1120px,100%);margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}.choice-card{height:510px;position:relative;overflow:hidden;display:flex;align-items:flex-end;color:#fff;background:var(--navy);box-shadow:var(--shadow);isolation:isolate}.choice-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s}.choice-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,17,34,.97) 0%,rgba(4,17,34,.64) 43%,rgba(4,17,34,.04) 100%);z-index:-1}.choice-card:hover img{transform:scale(1.055)}.choice-content{padding:37px;position:relative;width:100%}.choice-index{color:var(--gold-light);font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase}.choice-content h3{font:600 clamp(29px,3vw,39px)/1.12 "Playfair Display",serif;margin:14px 0}.choice-content p{font-size:13px;line-height:1.8;color:rgba(255,255,255,.78);max-width:460px;margin:0 0 22px}.card-action{display:inline-flex;align-items:center;gap:13px;padding:14px 19px;background:var(--gold);color:var(--navy);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:.2s}.card-action:hover{background:var(--gold-light);transform:translateY(-2px)}.card-action span{font-size:18px}.gateway-note{text-align:center;color:var(--muted);font-size:11px;margin:25px auto 0;max-width:650px;line-height:1.7}
+.trust-band{background:var(--navy);color:white;padding:30px 6%;display:flex;justify-content:center;gap:75px;flex-wrap:wrap}.trust-band strong{font:600 22px "Playfair Display",serif;color:var(--gold-light);display:block;text-align:center}.trust-band span{display:block;text-align:center;font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:rgba(255,255,255,.68);margin-top:5px}
+/* Logistics experience */
+#logistics{display:none}.log-nav{background:#fff;padding:15px 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:78px;z-index:20}.back-button{border:0;background:transparent;color:var(--navy);font-weight:700;font-size:11px;letter-spacing:1px}.log-nav-right{display:flex;align-items:center;gap:20px}.log-nav-right a{font-size:11px;font-weight:700;color:var(--navy)}.quote-btn{background:var(--navy);color:white!important;padding:12px 16px}.log-hero{min-height:550px;display:flex;align-items:center;color:white;position:relative;background:var(--navy);overflow:hidden}.log-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,17,34,.96),rgba(4,17,34,.72) 55%,rgba(4,17,34,.22)),url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=85") center/cover}.log-hero-inner{position:relative;width:min(1120px,88%);margin:auto;padding:90px 0}.log-hero h1{font:600 clamp(43px,5.8vw,70px)/1.08 "Playfair Display",serif;max-width:720px;margin:20px 0}.log-hero h1 em{color:var(--gold-light);font-style:normal}.log-hero p{font-size:14px;line-height:1.9;color:rgba(255,255,255,.76);max-width:600px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;background:var(--gold);color:var(--navy);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;border:0;transition:.2s}.btn:hover{background:var(--gold-light);transform:translateY(-2px)}.btn.navy{background:var(--navy);color:#fff}.log-section{padding:88px 6%}.log-section.cream{background:var(--cream)}.section-wrap{max-width:1120px;margin:auto}.section-head{max-width:700px;margin:0 auto 42px;text-align:center}.section-head .eyebrow{justify-content:center}.section-head h2{font:600 clamp(32px,4vw,47px)/1.15 "Playfair Display",serif;color:var(--navy);margin:15px 0}.section-head p{font-size:13px;line-height:1.8;color:var(--muted)}.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:white;padding:27px 25px;border:1px solid rgba(7,26,51,.07);min-height:190px;transition:.25s}.service:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.service .number{font-size:10px;letter-spacing:2px;color:#a8842d;font-weight:700}.service h3{font:600 21px "Playfair Display",serif;color:var(--navy);margin:16px 0 8px}.service p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}
+.log-split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.log-photo{position:relative;min-height:460px}.log-photo img{width:100%;height:460px;object-fit:cover;display:block}.photo-caption{position:absolute;right:-15px;bottom:22px;background:var(--gold);padding:21px 25px;color:var(--navy);font:600 19px/1.3 "Playfair Display",serif;max-width:220px;box-shadow:var(--shadow)}.log-copy h2{font:600 clamp(33px,4vw,47px)/1.15 "Playfair Display",serif;color:var(--navy);margin:16px 0}.log-copy>p{font-size:13px;line-height:1.9;color:var(--muted)}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}.benefit{border-top:1px solid var(--line);padding-top:14px}.benefit b{display:block;font-size:12px;color:var(--navy);margin-bottom:6px}.benefit span{font-size:11px;line-height:1.6;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:210px 210px;gap:14px}.gallery img{width:100%;height:100%;object-fit:cover}.gallery img:first-child{grid-row:span 2}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.process{border-top:1px solid var(--line);padding-top:18px}.process strong{font:600 29px "Playfair Display",serif;color:#b08d3b}.process h3{font-size:13px;color:var(--navy);margin:12px 0 7px}.process p{font-size:11px;line-height:1.7;color:var(--muted)}
+.faq-list{max-width:850px;margin:auto}.faq{border-bottom:1px solid var(--line);padding:19px 0}.faq summary{font-weight:700;font-size:13px;color:var(--navy);cursor:pointer}.faq p{font-size:12px;line-height:1.8;color:var(--muted);margin:12px 0 0}
+.contact{background:#eee8d9;padding:75px 6%}.contact-inner{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{font:600 clamp(31px,4vw,44px) "Playfair Display",serif;color:var(--navy);margin:14px 0}.contact p{font-size:13px;line-height:1.8;color:var(--muted);max-width:590px}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+.footer{background:#041326;color:white;padding:48px 6% 22px}.footer-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}.footer p,.footer a{font-size:11px;line-height:1.9;color:rgba(255,255,255,.63)}.footer h4{font-size:10px;letter-spacing:1.5px;color:var(--gold-light);text-transform:uppercase}.footer-bottom{max-width:1120px;margin:35px auto 0;padding-top:17px;border-top:1px solid rgba(255,255,255,.13);font-size:9px;color:rgba(255,255,255,.45);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.nav{padding:0 5%;height:70px}.navtag{display:none}.gateway-hero{min-height:540px}.hero-inner{padding:75px 0}.choose{padding:70px 5%}.choice-grid{grid-template-columns:1fr}.choice-card{height:440px}.trust-band{gap:30px}.log-nav{top:70px;padding:13px 5%}.log-nav-right{gap:10px}.log-nav-right a:not(.quote-btn){display:none}.log-section{padding:70px 5%}.services-grid{grid-template-columns:1fr 1fr}.log-split{grid-template-columns:1fr;gap:38px}.log-photo{min-height:350px}.log-photo img{height:350px}.photo-caption{right:8px}.gallery{grid-template-rows:160px 160px}.process-grid{grid-template-columns:1fr 1fr}.contact{padding:60px 5%}.contact-inner{align-items:flex-start;flex-direction:column}.footer-inner{grid-template-columns:1fr 1fr}.footer-inner>div:first-child{grid-column:1/-1}}
+@media(max-width:480px){.brandname{font-size:13px}.brandmark{width:40px;height:40px}.gateway-hero h1{font-size:43px}.gateway-hero p{font-size:13px}.hero-meta{gap:14px}.choice-card{height:420px}.choice-content{padding:27px}.choice-content h3{font-size:31px}.services-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:170px 130px}.gallery img:first-child{grid-row:auto;grid-column:span 2}.process-grid{gap:20px}.footer-inner{grid-template-columns:1fr}.footer-inner>div:first-child{grid-column:auto}.contact-actions{width:100%}.contact-actions .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header class="nav">
+ <a class="brand" href="#" onclick="showGateway();return false"><span class="brandmark">B</span><span class="brandname">BAMLEO<small>EVENTS PLANNING & LOGISTICS</small></span></a>
+ <span class="navtag">One brand · Two specialist services</span>
+ <button class="menu" onclick="showGateway()" aria-label="Back to main menu">⌂</button>
+</header>
+
+<main id="gateway">
+ <section class="gateway-hero">
+  <div class="hero-inner">
+   <div class="eyebrow">Welcome to BamLeo</div>
+   <h1>We create moments.<br>We move <em>what matters.</em></h1>
+   <p>BamLeo brings two specialist services together under one trusted name. Whether you're planning an unforgettable event or need goods moved safely and professionally, you're in the right place.</p>
+   <div class="hero-meta"><span>Safe & secure</span><span>Professional service</span><span>Abuja & beyond</span></div>
+  </div>
+ </section>
+ <section class="choose" id="choose">
+  <div class="heading"><div class="eyebrow">Choose your BamLeo experience</div><h2>How can we serve you today?</h2><p>Explore the service that matches your needs. Select one of the two divisions below to continue to the right place.</p></div>
+  <div class="choice-grid">
+   <a class="choice-card" href="https://bamleoevents.ng/" target="_blank" rel="noopener">
+    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85" alt="Luxury wedding and event reception with elegant table styling" loading="lazy">
+    <div class="choice-content"><div class="choice-index">01 / Events & experiences</div><h3>BamLeo Events Planning</h3><p>Luxury events, catering, creative set-ups and space management. Discover beautifully planned celebrations and event experiences, with the full details on our dedicated event website.</p><span class="card-action">VISIT EVENT PLANNING WEBSITE <span>↗</span></span></div>
+   </a>
+   <a class="choice-card" href="#logistics" onclick="showLogistics();return false">
+    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85" alt="Professional logistics warehouse with parcels and freight operations" loading="lazy">
+    <div class="choice-content"><div class="choice-index">02 / Transport & delivery</div><h3>BamLeo Logistics & Haulage</h3><p>Goods delivery, haulage, home and office relocation, business deliveries and event equipment transportation. Explore our logistics services and make an enquiry.</p><span class="card-action">EXPLORE LOGISTICS SERVICES <span>→</span></span></div>
+   </a>
+  </div>
+  <p class="gateway-note">BamLeo Events Planning opens the existing event website in a new tab. BamLeo Logistics opens the dedicated logistics experience on this website.</p>
+ </section>
+ <section class="trust-band"><div><strong>Safe</strong><span>Secure handling</span></div><div><strong>Reliable</strong><span>Dependable service</span></div><div><strong>On time</strong><span>Professional delivery</span></div><div><strong>One team</strong><span>Customer focused</span></div></section>
+</main>
+
+<main id="logistics">
+ <div class="log-nav">
+  <button class="back-button" onclick="showGateway()">← ALL BAMLEO SERVICES</button>
+  <div class="log-nav-right"><a href="#log-services">OUR SERVICES</a><a href="#log-about">WHY BAMLEO</a><a href="#log-contact" class="quote-btn">GET A QUOTE ↗</a></div>
+ </div>
+ <section class="log-hero">
+  <div class="log-hero-inner"><div class="eyebrow">BamLeo Logistics & Haulage</div><h1>Your goods.<br><em>Our responsibility.</em></h1><p>Moving your goods, people and business with care, efficiency and professionalism. From everyday deliveries to relocations and haulage requirements, BamLeo is ready to help you move forward.</p><a class="btn" href="https://wa.me/2349124637711?text=Hello%20BamLeo%2C%20I%20would%20like%20to%20make%20a%20logistics%20enquiry." target="_blank" rel="noopener">REQUEST A LOGISTICS QUOTE ↗</a></div>
+ </section>
+ <section class="log-section cream" id="log-services">
+  <div class="section-wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Logistics solutions for real business needs.</h2><p>Whether you're an individual, a growing business or an event professional, our logistics services are designed to help you move goods and equipment with less stress.</p></div>
+   <div class="services-grid">
+    <article class="service"><span class="number">01 / DELIVERY</span><h3>Goods Delivery</h3><p>Safe and timely delivery of packages, goods and cargo, with care taken throughout the process.</p></article>
+    <article class="service"><span class="number">02 / RELOCATION</span><h3>Home & Office Moves</h3><p>Hassle-free relocation support for homes, offices and business spaces.</p></article>
+    <article class="service"><span class="number">03 / BUSINESS</span><h3>Business Deliveries</h3><p>Delivery support for businesses that need their products and supplies moved reliably.</p></article>
+    <article class="service"><span class="number">04 / EVENT SUPPORT</span><h3>Event Equipment Transport</h3><p>Transportation of event essentials, materials and equipment to support smooth event execution.</p></article>
+    <article class="service"><span class="number">05 / FLEXIBLE LOGISTICS</span><h3>Short & Long-Term Logistics</h3><p>Flexible logistics options for short-term and ongoing transport requirements.</p></article>
+    <article class="service"><span class="number">06 / HAULAGE</span><h3>Haulage Services</h3><p>Goods and cargo haulage. Contact our team to discuss your load, collection point and destination.</p></article>
+   </div>
+  </div>
+ </section>
+ <section class="log-section" id="log-about">
+  <div class="section-wrap log-split">
+   <div class="log-photo"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1100&q=85" alt="Packages and parcels prepared for transport" loading="lazy"><div class="photo-caption">Safe. Reliable.<br>On time.</div></div>
+   <div class="log-copy"><div class="eyebrow">Why choose BamLeo</div><h2>We treat every delivery like it matters. Because it does.</h2><p>We understand that goods, equipment and business deliveries are important. Our approach is built around safe handling, clear communication and professional coordination.</p><p>Tell us what you need moved, where it needs to go and when you need the service. Our team can discuss the right support for your request.</p>
+    <div class="benefits"><div class="benefit"><b>Safe & secure handling</b><span>Careful attention to goods and equipment.</span></div><div class="benefit"><b>On-time service</b><span>Coordination focused on your schedule.</span></div><div class="benefit"><b>Professional team</b><span>Service delivered with responsibility.</span></div><div class="benefit"><b>Abuja & beyond</b><span>Contact us to discuss your destination.</span></div></div>
+    <a class="btn navy" href="https://wa.me/2349124637711" target="_blank" rel="noopener">TALK TO THE LOGISTICS TEAM ↗</a>
+   </div>
+  </div>
+ </section>
+ <section class="log-section cream">
+  <div class="section-wrap"><div class="section-head"><div class="eyebrow">A look at logistics in action</div><h2>Moving goods. Supporting businesses.</h2><p>Visual examples of the transport, warehousing and delivery environments behind modern logistics.</p></div>
+   <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1000&q=85" alt="Freight truck on the road" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=85" alt="Warehouse storage and logistics" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&w=800&q=85" alt="Cardboard packages ready for delivery" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&w=800&q=85" alt="Logistics and freight loading" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=800&q=85" alt="Parcel packaging and dispatch" loading="lazy">
+   </div>
+  </div>
+ </section>
+ <section class="log-section">
+  <div class="section-wrap"><div class="section-head"><div class="eyebrow">Simple, clear process</div><h2>Getting started is easy.</h2><p>We make it easy to tell us what you need and begin the conversation.</p></div>
+   <div class="process-grid"><div class="process"><strong>01</strong><h3>Make an enquiry</h3><p>Contact us by phone or WhatsApp and tell us what you need.</p></div><div class="process"><strong>02</strong><h3>Share the details</h3><p>Provide your pickup location, destination, goods and preferred date.</p></div><div class="process"><strong>03</strong><h3>Discuss your request</h3><p>Our team will discuss the service and relevant arrangements with you.</p></div><div class="process"><strong>04</strong><h3>Move with BamLeo</h3><p>Proceed with the agreed logistics service and coordination.</p></div></div>
+  </div>
+ </section>
+ <section class="log-section cream">
+  <div class="section-wrap"><div class="section-head"><div class="eyebrow">Frequently asked questions</div><h2>Questions? We've got you.</h2></div>
+   <div class="faq-list">
+    <details class="faq"><summary>What logistics services does BamLeo provide?</summary><p>BamLeo lists goods delivery, home and office moves, business deliveries, event equipment transport, short and long-term logistics, and haulage services.</p></details>
+    <details class="faq"><summary>Where does BamLeo operate?</summary><p>BamLeo advertises Abuja and beyond. Contact the team with your pickup and delivery locations to confirm whether your route can be handled.</p></details>
+    <details class="faq"><summary>How do I request a delivery or haulage service?</summary><p>Call or WhatsApp the team with your pickup point, destination, type of goods or equipment, and preferred date.</p></details>
+    <details class="faq"><summary>Can BamLeo transport event equipment?</summary><p>Yes. Event equipment transportation is one of the services listed by BamLeo Logistics.</p></details>
+    <details class="faq"><summary>How can I contact BamLeo?</summary><p>Call 0912 463 7711 or 0806 070 4989, or use the WhatsApp enquiry button on this page.</p></details>
+   </div>
+  </div>
+ </section>
+ <section class="contact" id="log-contact">
+  <div class="contact-inner"><div><div class="eyebrow">Let's get moving</div><h2>Need a delivery, relocation or haulage service?</h2><p>Speak with BamLeo Logistics. Share your requirements and let the team help you take the next step.</p><p><strong>Call:</strong> 0912 463 7711 · 0806 070 4989<br><strong>Instagram:</strong> @bamleo_logistics<br><strong>Service area:</strong> Abuja & beyond, Nigeria</p></div><div class="contact-actions"><a class="btn navy" href="tel:+2349124637711">CALL 0912 463 7711</a><a class="btn" href="https://wa.me/2349124637711?text=Hello%20BamLeo%20Logistics%2C%20I%20need%20a%20quote." target="_blank" rel="noopener">WHATSAPP US ↗</a></div></div>
+ </section>
+ <footer class="footer"><div class="footer-inner">
+  <div><a class="brand" href="#" onclick="showGateway();return false"><span class="brandmark">B</span><span class="brandname" style="color:white">BAMLEO<small style="color:rgba(255,255,255,.55)">EVENTS PLANNING & LOGISTICS</small></span></a><p style="max-width:340px;margin-top:16px">Moving your goods, people and business with care, efficiency and professionalism. Abuja and beyond, Nigeria.</p></div>
+  <div><h4>Our divisions</h4><p><a href="#" onclick="showGateway();return false">BamLeo main portal</a><br><a href="https://bamleoevents.ng/" target="_blank" rel="noopener">BamLeo Events Planning ↗</a><br><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Logistics & Haulage</a></p></div>
+  <div><h4>Contact</h4><p><a href="tel:+2349124637711">0912 463 7711</a><br><a href="tel:+2348060704989">0806 070 4989</a><br><a href="https://www.instagram.com/bam_leoevents/" target="_blank" rel="noopener">@bam_leoevents</a><br>Abuja & beyond, Nigeria</p></div>
+ </div><div class="footer-bottom"><span>© <span id="year"></span> BamLeo Events Planning & Logistics. All rights reserved.</span><span>SAFE · RELIABLE · ON TIME</span></div></footer>
+</main>
+<script>
+function showGateway(){document.getElementById('gateway').style.display='block';document.getElementById('logistics').style.display='none';window.scrollTo({top:0,behavior:'smooth'});}
+function showLogistics(){document.getElementById('gateway').style.display='none';document.getElementById('logistics').style.display='block';window.scrollTo({top:0,behavior:'smooth'});}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
